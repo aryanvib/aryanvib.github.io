@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Released [DuplexWorld-Omni](https://duplexworld.github.io/omni), a live benchmark for audio-visual full-duplex agents <img class="news-logo" src="/assets/img/logos/centific.svg" alt="Centific" title="Centific">.
+<img class="news-thumb" src="/assets/img/publication_preview/duplexworld_omni.png" alt="">Released [DuplexWorld-Omni](https://duplexworld.github.io/omni), a live benchmark for audio-visual full-duplex agents <img class="news-logo" src="/assets/img/logos/centific.svg" alt="Centific" title="Centific">.
