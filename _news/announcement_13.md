@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[DuplexWorld-Omni](https://duplexworld.github.io/omni) released — live benchmarking of full-duplex audio-visual agents on everyday tasks <img class="news-logo" src="/assets/img/logos/centific.svg" alt="Centific" title="Centific">.
+Released [DuplexWorld-Omni](https://duplexworld.github.io/omni), a live benchmark for audio-visual full-duplex agents <img class="news-logo" src="/assets/img/logos/centific.svg" alt="Centific" title="Centific">.
